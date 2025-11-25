@@ -49,7 +49,7 @@ st.write("Upload an image to detect: **Bird Drops, Dust, Physical Damage, Electr
 file = st.file_uploader("Upload Image", type=["jpg", "png", "jpeg"])
 
 def import_and_predict(image_data, model):
-    size = (180, 180)    
+    size = (180, 180)
     image = ImageOps.fit(image_data, size, Image.Resampling.LANCZOS)
     img = np.asarray(image)
     img = img / 255.0

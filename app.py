@@ -77,3 +77,4 @@ else:
         else:
             st.error(f"⚠️ Fault Detected: {predicted_class}")
             st.info("Recommendation: Schedule maintenance check.")
+
